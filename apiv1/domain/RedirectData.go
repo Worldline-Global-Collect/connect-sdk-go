@@ -5,8 +5,7 @@ package domain
 
 // RedirectData represents class RedirectData.
 type RedirectData struct {
-	RETURNMAC   *string `json:"RETURNMAC,omitempty"`
-	RedirectURL *string `json:"redirectURL,omitempty"`
+	RedirectDataBase
 }
 
 // NewRedirectData constructs a new RedirectData instance.

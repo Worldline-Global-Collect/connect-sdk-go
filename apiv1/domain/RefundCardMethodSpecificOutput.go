@@ -5,11 +5,9 @@ package domain
 
 // RefundCardMethodSpecificOutput represents class RefundCardMethodSpecificOutput.
 type RefundCardMethodSpecificOutput struct {
-	AuthorisationCode   *string         `json:"authorisationCode,omitempty"`
-	Card                *CardEssentials `json:"card,omitempty"`
-	RefundProductID     *int32          `json:"refundProductId,omitempty"`
-	TotalAmountPaid     *int64          `json:"totalAmountPaid,omitempty"`
-	TotalAmountRefunded *int64          `json:"totalAmountRefunded,omitempty"`
+	RefundMethodSpecificOutput
+	AuthorisationCode *string         `json:"authorisationCode,omitempty"`
+	Card              *CardEssentials `json:"card,omitempty"`
 }
 
 // NewRefundCardMethodSpecificOutput constructs a new RefundCardMethodSpecificOutput instance.

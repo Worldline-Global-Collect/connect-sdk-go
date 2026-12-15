@@ -5,8 +5,7 @@ package domain
 
 // EInvoicePaymentMethodSpecificInputBase represents class EInvoicePaymentMethodSpecificInputBase.
 type EInvoicePaymentMethodSpecificInputBase struct {
-	PaymentProductID *int32 `json:"paymentProductId,omitempty"`
-	RequiresApproval *bool  `json:"requiresApproval,omitempty"`
+	AbstractEInvoicePaymentMethodSpecificInput
 }
 
 // NewEInvoicePaymentMethodSpecificInputBase constructs a new EInvoicePaymentMethodSpecificInputBase instance.

@@ -5,8 +5,8 @@ package domain
 
 // BankTransferPaymentMethodSpecificOutput represents class BankTransferPaymentMethodSpecificOutput.
 type BankTransferPaymentMethodSpecificOutput struct {
-	FraudResults     *FraudResults `json:"fraudResults,omitempty"`
-	PaymentProductID *int32        `json:"paymentProductId,omitempty"`
+	AbstractPaymentMethodSpecificOutput
+	FraudResults *FraudResults `json:"fraudResults,omitempty"`
 }
 
 // NewBankTransferPaymentMethodSpecificOutput constructs a new BankTransferPaymentMethodSpecificOutput instance.

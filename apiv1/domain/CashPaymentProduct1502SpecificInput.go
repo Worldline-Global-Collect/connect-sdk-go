@@ -5,7 +5,7 @@ package domain
 
 // CashPaymentProduct1502SpecificInput represents class CashPaymentProduct1502SpecificInput.
 type CashPaymentProduct1502SpecificInput struct {
-	ReturnURL *string `json:"returnUrl,omitempty"`
+	CashPaymentProductWithRedirectSpecificInputBase
 }
 
 // NewCashPaymentProduct1502SpecificInput constructs a new CashPaymentProduct1502SpecificInput instance.

@@ -5,12 +5,9 @@ package domain
 
 // Card represents class Card.
 type Card struct {
-	CardNumber     *string `json:"cardNumber,omitempty"`
-	CardholderName *string `json:"cardholderName,omitempty"`
-	Cvv            *string `json:"cvv,omitempty"`
-	ExpiryDate     *string `json:"expiryDate,omitempty"`
-	IssueNumber    *string `json:"issueNumber,omitempty"`
-	PartialPin     *string `json:"partialPin,omitempty"`
+	CardWithoutCvv
+	Cvv        *string `json:"cvv,omitempty"`
+	PartialPin *string `json:"partialPin,omitempty"`
 }
 
 // NewCard constructs a new Card instance.

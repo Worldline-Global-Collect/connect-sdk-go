@@ -5,7 +5,7 @@ package domain
 
 // CaptureOutput represents class CaptureOutput.
 type CaptureOutput struct {
-	AmountOfMoney                              *AmountOfMoney                              `json:"amountOfMoney,omitempty"`
+	OrderOutput
 	AmountPaid                                 *int64                                      `json:"amountPaid,omitempty"`
 	AmountReversed                             *int64                                      `json:"amountReversed,omitempty"`
 	BankTransferPaymentMethodSpecificOutput    *BankTransferPaymentMethodSpecificOutput    `json:"bankTransferPaymentMethodSpecificOutput,omitempty"`
@@ -13,7 +13,6 @@ type CaptureOutput struct {
 	CashPaymentMethodSpecificOutput            *CashPaymentMethodSpecificOutput            `json:"cashPaymentMethodSpecificOutput,omitempty"`
 	PaymentMethod                              *string                                     `json:"paymentMethod,omitempty"`
 	RedirectPaymentMethodSpecificOutput        *RedirectPaymentMethodSpecificOutput        `json:"redirectPaymentMethodSpecificOutput,omitempty"`
-	References                                 *PaymentReferences                          `json:"references,omitempty"`
 	ReversalReason                             *string                                     `json:"reversalReason,omitempty"`
 	SepaDirectDebitPaymentMethodSpecificOutput *SepaDirectDebitPaymentMethodSpecificOutput `json:"sepaDirectDebitPaymentMethodSpecificOutput,omitempty"`
 }

@@ -102,8 +102,11 @@ func TestIntegratedPayment(t *testing.T) {
 	order.Customer = &customer
 	request.Order = &order
 
+	var redirectionData domain.RedirectionData
+	redirectionData.ReturnURL = NewString("http://example.com/")
+
 	var paymentMethodSpecificInput domain.RedirectPaymentMethodSpecificInput
-	paymentMethodSpecificInput.ReturnURL = NewString("http://example.com/")
+	paymentMethodSpecificInput.RedirectionData = &redirectionData
 	paymentMethodSpecificInput.PaymentProductID = NewInt32(809)
 
 	var paymentProductSpecificInput domain.RedirectPaymentProduct809SpecificInput

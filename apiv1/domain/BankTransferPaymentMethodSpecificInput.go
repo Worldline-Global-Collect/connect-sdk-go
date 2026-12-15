@@ -5,8 +5,7 @@ package domain
 
 // BankTransferPaymentMethodSpecificInput represents class BankTransferPaymentMethodSpecificInput.
 type BankTransferPaymentMethodSpecificInput struct {
-	AdditionalReference *string `json:"additionalReference,omitempty"`
-	PaymentProductID    *int32  `json:"paymentProductId,omitempty"`
+	AbstractBankTransferPaymentMethodSpecificInput
 }
 
 // NewBankTransferPaymentMethodSpecificInput constructs a new BankTransferPaymentMethodSpecificInput instance.

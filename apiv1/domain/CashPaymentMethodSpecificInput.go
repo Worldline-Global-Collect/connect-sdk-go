@@ -5,6 +5,7 @@ package domain
 
 // CashPaymentMethodSpecificInput represents class CashPaymentMethodSpecificInput.
 type CashPaymentMethodSpecificInput struct {
+	AbstractCashPaymentMethodSpecificInput
 	PaymentProduct1502SpecificInput *CashPaymentProduct1502SpecificInput `json:"paymentProduct1502SpecificInput,omitempty"`
 	// Deprecated: No replacement
 	PaymentProduct1503SpecificInput *CashPaymentProduct1503SpecificInput `json:"paymentProduct1503SpecificInput,omitempty"`
@@ -17,7 +18,6 @@ type CashPaymentMethodSpecificInput struct {
 	PaymentProduct1524SpecificInput *CashPaymentProduct1524SpecificInput `json:"paymentProduct1524SpecificInput,omitempty"`
 	PaymentProduct1525SpecificInput *CashPaymentProduct1525SpecificInput `json:"paymentProduct1525SpecificInput,omitempty"`
 	PaymentProduct1526SpecificInput *CashPaymentProduct1526SpecificInput `json:"paymentProduct1526SpecificInput,omitempty"`
-	PaymentProductID                *int32                               `json:"paymentProductId,omitempty"`
 }
 
 // NewCashPaymentMethodSpecificInput constructs a new CashPaymentMethodSpecificInput instance.

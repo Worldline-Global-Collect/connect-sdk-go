@@ -5,8 +5,7 @@ package domain
 
 // ContactDetails represents class ContactDetails.
 type ContactDetails struct {
-	EmailAddress      *string `json:"emailAddress,omitempty"`
-	EmailMessageType  *string `json:"emailMessageType,omitempty"`
+	ContactDetailsBase
 	FaxNumber         *string `json:"faxNumber,omitempty"`
 	MobilePhoneNumber *string `json:"mobilePhoneNumber,omitempty"`
 	PhoneNumber       *string `json:"phoneNumber,omitempty"`

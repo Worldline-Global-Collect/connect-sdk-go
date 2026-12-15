@@ -5,9 +5,7 @@ package domain
 
 // RefundCashMethodSpecificOutput represents class RefundCashMethodSpecificOutput.
 type RefundCashMethodSpecificOutput struct {
-	RefundProductID     *int32 `json:"refundProductId,omitempty"`
-	TotalAmountPaid     *int64 `json:"totalAmountPaid,omitempty"`
-	TotalAmountRefunded *int64 `json:"totalAmountRefunded,omitempty"`
+	RefundMethodSpecificOutput
 }
 
 // NewRefundCashMethodSpecificOutput constructs a new RefundCashMethodSpecificOutput instance.

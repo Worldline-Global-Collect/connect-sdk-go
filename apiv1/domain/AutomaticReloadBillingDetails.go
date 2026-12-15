@@ -5,8 +5,8 @@ package domain
 
 // AutomaticReloadBillingDetails represents class AutomaticReloadBillingDetails.
 type AutomaticReloadBillingDetails struct {
-	AutomaticReloadPaymentThresholdAmount *int64  `json:"automaticReloadPaymentThresholdAmount,omitempty"`
-	Description                           *string `json:"description,omitempty"`
+	BaseBillingDetails
+	AutomaticReloadPaymentThresholdAmount *int64 `json:"automaticReloadPaymentThresholdAmount,omitempty"`
 }
 
 // NewAutomaticReloadBillingDetails constructs a new AutomaticReloadBillingDetails instance.

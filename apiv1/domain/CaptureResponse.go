@@ -5,10 +5,7 @@ package domain
 
 // CaptureResponse represents class CaptureResponse.
 type CaptureResponse struct {
-	CaptureOutput *CaptureOutput       `json:"captureOutput,omitempty"`
-	ID            *string              `json:"id,omitempty"`
-	Status        *string              `json:"status,omitempty"`
-	StatusOutput  *CaptureStatusOutput `json:"statusOutput,omitempty"`
+	Capture
 }
 
 // NewCaptureResponse constructs a new CaptureResponse instance.

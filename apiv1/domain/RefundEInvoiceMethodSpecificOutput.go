@@ -5,9 +5,7 @@ package domain
 
 // RefundEInvoiceMethodSpecificOutput represents class RefundEInvoiceMethodSpecificOutput.
 type RefundEInvoiceMethodSpecificOutput struct {
-	RefundProductID     *int32 `json:"refundProductId,omitempty"`
-	TotalAmountPaid     *int64 `json:"totalAmountPaid,omitempty"`
-	TotalAmountRefunded *int64 `json:"totalAmountRefunded,omitempty"`
+	RefundMethodSpecificOutput
 }
 
 // NewRefundEInvoiceMethodSpecificOutput constructs a new RefundEInvoiceMethodSpecificOutput instance.

@@ -5,8 +5,7 @@ package domain
 
 // AuthenticationIndicator represents class AuthenticationIndicator.
 type AuthenticationIndicator struct {
-	Name  *string `json:"name,omitempty"`
-	Value *string `json:"value,omitempty"`
+	AbstractIndicator
 }
 
 // NewAuthenticationIndicator constructs a new AuthenticationIndicator instance.

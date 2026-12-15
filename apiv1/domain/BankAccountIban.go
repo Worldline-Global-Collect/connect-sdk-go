@@ -5,8 +5,8 @@ package domain
 
 // BankAccountIban represents class BankAccountIban.
 type BankAccountIban struct {
-	AccountHolderName *string `json:"accountHolderName,omitempty"`
-	Iban              *string `json:"iban,omitempty"`
+	BankAccount
+	Iban *string `json:"iban,omitempty"`
 }
 
 // NewBankAccountIban constructs a new BankAccountIban instance.

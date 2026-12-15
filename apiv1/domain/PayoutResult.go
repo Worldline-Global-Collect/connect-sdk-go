@@ -5,7 +5,7 @@ package domain
 
 // PayoutResult represents class PayoutResult.
 type PayoutResult struct {
-	ID           *string            `json:"id,omitempty"`
+	AbstractOrderStatus
 	PayoutOutput *OrderOutput       `json:"payoutOutput,omitempty"`
 	Status       *string            `json:"status,omitempty"`
 	StatusOutput *OrderStatusOutput `json:"statusOutput,omitempty"`

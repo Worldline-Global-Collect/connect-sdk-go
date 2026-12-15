@@ -5,10 +5,7 @@ package domain
 
 // PayoutResponse represents class PayoutResponse.
 type PayoutResponse struct {
-	ID           *string            `json:"id,omitempty"`
-	PayoutOutput *OrderOutput       `json:"payoutOutput,omitempty"`
-	Status       *string            `json:"status,omitempty"`
-	StatusOutput *OrderStatusOutput `json:"statusOutput,omitempty"`
+	PayoutResult
 }
 
 // NewPayoutResponse constructs a new PayoutResponse instance.

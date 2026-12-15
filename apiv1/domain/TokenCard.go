@@ -5,7 +5,7 @@ package domain
 
 // TokenCard represents class TokenCard.
 type TokenCard struct {
-	Alias    *string        `json:"alias,omitempty"`
+	AbstractToken
 	Customer *CustomerToken `json:"customer,omitempty"`
 	Data     *TokenCardData `json:"data,omitempty"`
 }

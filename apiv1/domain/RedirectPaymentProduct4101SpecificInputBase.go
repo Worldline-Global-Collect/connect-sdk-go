@@ -5,6 +5,7 @@ package domain
 
 // RedirectPaymentProduct4101SpecificInputBase represents class RedirectPaymentProduct4101SpecificInputBase.
 type RedirectPaymentProduct4101SpecificInputBase struct {
+	AbstractRedirectPaymentProduct4101SpecificInput
 	DisplayName *string `json:"displayName,omitempty"`
 }
 

@@ -5,9 +5,7 @@ package domain
 
 // CompletePaymentResponse represents class CompletePaymentResponse.
 type CompletePaymentResponse struct {
-	CreationOutput *PaymentCreationOutput `json:"creationOutput,omitempty"`
-	MerchantAction *MerchantAction        `json:"merchantAction,omitempty"`
-	Payment        *Payment               `json:"payment,omitempty"`
+	CreatePaymentResult
 }
 
 // NewCompletePaymentResponse constructs a new CompletePaymentResponse instance.

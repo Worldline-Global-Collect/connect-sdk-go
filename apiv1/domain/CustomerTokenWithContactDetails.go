@@ -5,13 +5,8 @@ package domain
 
 // CustomerTokenWithContactDetails represents class CustomerTokenWithContactDetails.
 type CustomerTokenWithContactDetails struct {
-	BillingAddress      *Address                  `json:"billingAddress,omitempty"`
-	CompanyInformation  *CompanyInformation       `json:"companyInformation,omitempty"`
-	ContactDetails      *ContactDetailsToken      `json:"contactDetails,omitempty"`
-	MerchantCustomerID  *string                   `json:"merchantCustomerId,omitempty"`
-	PersonalInformation *PersonalInformationToken `json:"personalInformation,omitempty"`
-	// Deprecated: Use companyInformation.vatNumber instead
-	VatNumber           *string                   `json:"vatNumber,omitempty"`
+	CustomerToken
+	ContactDetails *ContactDetailsToken `json:"contactDetails,omitempty"`
 }
 
 // NewCustomerTokenWithContactDetails constructs a new CustomerTokenWithContactDetails instance.

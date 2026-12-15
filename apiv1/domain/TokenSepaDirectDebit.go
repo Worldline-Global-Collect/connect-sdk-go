@@ -5,7 +5,7 @@ package domain
 
 // TokenSepaDirectDebit represents class TokenSepaDirectDebit.
 type TokenSepaDirectDebit struct {
-	Alias    *string                          `json:"alias,omitempty"`
+	AbstractToken
 	Customer *CustomerTokenWithContactDetails `json:"customer,omitempty"`
 	Mandate  *MandateSepaDirectDebit          `json:"mandate,omitempty"`
 }

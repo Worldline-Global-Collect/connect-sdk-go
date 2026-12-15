@@ -5,8 +5,7 @@ package domain
 
 // BankDetailsRequest represents class BankDetailsRequest.
 type BankDetailsRequest struct {
-	BankAccountBban *BankAccountBban `json:"bankAccountBban,omitempty"`
-	BankAccountIban *BankAccountIban `json:"bankAccountIban,omitempty"`
+	BankDetails
 }
 
 // NewBankDetailsRequest constructs a new BankDetailsRequest instance.

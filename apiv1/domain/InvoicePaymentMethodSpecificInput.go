@@ -5,8 +5,8 @@ package domain
 
 // InvoicePaymentMethodSpecificInput represents class InvoicePaymentMethodSpecificInput.
 type InvoicePaymentMethodSpecificInput struct {
+	AbstractPaymentMethodSpecificInput
 	AdditionalReference *string `json:"additionalReference,omitempty"`
-	PaymentProductID    *int32  `json:"paymentProductId,omitempty"`
 }
 
 // NewInvoicePaymentMethodSpecificInput constructs a new InvoicePaymentMethodSpecificInput instance.

@@ -5,8 +5,8 @@ package domain
 
 // Capture represents class Capture.
 type Capture struct {
+	AbstractOrderStatus
 	CaptureOutput *CaptureOutput       `json:"captureOutput,omitempty"`
-	ID            *string              `json:"id,omitempty"`
 	Status        *string              `json:"status,omitempty"`
 	StatusOutput  *CaptureStatusOutput `json:"statusOutput,omitempty"`
 }

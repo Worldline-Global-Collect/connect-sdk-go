@@ -5,8 +5,7 @@ package domain
 
 // ClickToPayConfigurationMastercard represents class ClickToPayConfigurationMastercard.
 type ClickToPayConfigurationMastercard struct {
-	SrcInitiatorID *string `json:"srcInitiatorId,omitempty"`
-	SrciDpaID      *string `json:"srciDpaId,omitempty"`
+	ClickToPaySchemeConfigurationBase
 }
 
 // NewClickToPayConfigurationMastercard constructs a new ClickToPayConfigurationMastercard instance.

@@ -5,9 +5,7 @@ package domain
 
 // ApproveTokenRequest represents class ApproveTokenRequest.
 type ApproveTokenRequest struct {
-	MandateSignatureDate  *string `json:"mandateSignatureDate,omitempty"`
-	MandateSignaturePlace *string `json:"mandateSignaturePlace,omitempty"`
-	MandateSigned         *bool   `json:"mandateSigned,omitempty"`
+	MandateApproval
 }
 
 // NewApproveTokenRequest constructs a new ApproveTokenRequest instance.

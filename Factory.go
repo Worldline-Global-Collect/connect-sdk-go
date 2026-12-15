@@ -30,16 +30,6 @@ func CreateCommunicatorBuilder(apiKeyID, secretAPIKey, integrator string) (*Comm
 func CreateCommunicatorBuilderFromConfiguration(config *configuration.CommunicatorConfiguration) (*CommunicatorBuilder, error) {
 	builder := NewCommunicatorBuilder()
 
-	connection, err := communicator.NewDefaultConnection(config.SocketTimeout,
-		config.ConnectTimeout,
-		config.KeepAliveTimeout,
-		config.IdleTimeout,
-		config.MaxConnections,
-		config.Proxy)
-	if err != nil {
-		return nil, err
-	}
-
 	metadataProviderBuilder, err := communicator.NewMetadataProviderBuilder(config.Integrator)
 	if err != nil {
 		return nil, err
@@ -52,6 +42,16 @@ func CreateCommunicatorBuilderFromConfiguration(config *configuration.Communicat
 	}
 
 	authenticator, err := getAuthenticator(config)
+	if err != nil {
+		return nil, err
+	}
+
+	connection, err := communicator.NewDefaultConnection(config.SocketTimeout,
+		config.ConnectTimeout,
+		config.KeepAliveTimeout,
+		config.IdleTimeout,
+		config.MaxConnections,
+		config.Proxy)
 	if err != nil {
 		return nil, err
 	}

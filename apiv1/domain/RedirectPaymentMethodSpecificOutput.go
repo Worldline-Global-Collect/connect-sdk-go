@@ -5,6 +5,7 @@ package domain
 
 // RedirectPaymentMethodSpecificOutput represents class RedirectPaymentMethodSpecificOutput.
 type RedirectPaymentMethodSpecificOutput struct {
+	AbstractPaymentMethodSpecificOutput
 	BankAccountBban                  *BankAccountBban                  `json:"bankAccountBban,omitempty"`
 	BankAccountIban                  *BankAccountIban                  `json:"bankAccountIban,omitempty"`
 	Bic                              *string                           `json:"bic,omitempty"`
@@ -13,7 +14,6 @@ type RedirectPaymentMethodSpecificOutput struct {
 	PaymentProduct806SpecificOutput  *PaymentProduct806SpecificOutput  `json:"paymentProduct806SpecificOutput,omitempty"`
 	PaymentProduct840SpecificOutput  *PaymentProduct840SpecificOutput  `json:"paymentProduct840SpecificOutput,omitempty"`
 	PaymentProduct866SpecificOutput  *PaymentProduct866SpecificOutput  `json:"paymentProduct866SpecificOutput,omitempty"`
-	PaymentProductID                 *int32                            `json:"paymentProductId,omitempty"`
 	Token                            *string                           `json:"token,omitempty"`
 }
 

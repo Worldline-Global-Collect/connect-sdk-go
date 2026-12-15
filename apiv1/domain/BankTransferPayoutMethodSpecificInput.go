@@ -5,6 +5,7 @@ package domain
 
 // BankTransferPayoutMethodSpecificInput represents class BankTransferPayoutMethodSpecificInput.
 type BankTransferPayoutMethodSpecificInput struct {
+	AbstractPayoutMethodSpecificInput
 	BankAccountBban *BankAccountBban `json:"bankAccountBban,omitempty"`
 	BankAccountIban *BankAccountIban `json:"bankAccountIban,omitempty"`
 	// Deprecated: Moved to PayoutDetails

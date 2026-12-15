@@ -5,8 +5,8 @@ package domain
 
 // CashPaymentMethodSpecificOutput represents class CashPaymentMethodSpecificOutput.
 type CashPaymentMethodSpecificOutput struct {
-	FraudResults     *FraudResults `json:"fraudResults,omitempty"`
-	PaymentProductID *int32        `json:"paymentProductId,omitempty"`
+	AbstractPaymentMethodSpecificOutput
+	FraudResults *FraudResults `json:"fraudResults,omitempty"`
 }
 
 // NewCashPaymentMethodSpecificOutput constructs a new CashPaymentMethodSpecificOutput instance.

@@ -5,7 +5,7 @@ package domain
 
 // RefundResult represents class RefundResult.
 type RefundResult struct {
-	ID           *string            `json:"id,omitempty"`
+	AbstractOrderStatus
 	RefundOutput *RefundOutput      `json:"refundOutput,omitempty"`
 	Status       *string            `json:"status,omitempty"`
 	StatusOutput *OrderStatusOutput `json:"statusOutput,omitempty"`

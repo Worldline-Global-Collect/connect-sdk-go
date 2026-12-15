@@ -5,15 +5,8 @@ package domain
 
 // AddressPersonal represents class AddressPersonal.
 type AddressPersonal struct {
-	AdditionalInfo *string       `json:"additionalInfo,omitempty"`
-	City           *string       `json:"city,omitempty"`
-	CountryCode    *string       `json:"countryCode,omitempty"`
-	HouseNumber    *string       `json:"houseNumber,omitempty"`
-	Name           *PersonalName `json:"name,omitempty"`
-	State          *string       `json:"state,omitempty"`
-	StateCode      *string       `json:"stateCode,omitempty"`
-	Street         *string       `json:"street,omitempty"`
-	Zip            *string       `json:"zip,omitempty"`
+	Address
+	Name *PersonalName `json:"name,omitempty"`
 }
 
 // NewAddressPersonal constructs a new AddressPersonal instance.

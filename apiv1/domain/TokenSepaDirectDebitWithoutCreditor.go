@@ -5,7 +5,7 @@ package domain
 
 // TokenSepaDirectDebitWithoutCreditor represents class TokenSepaDirectDebitWithoutCreditor.
 type TokenSepaDirectDebitWithoutCreditor struct {
-	Alias    *string                                `json:"alias,omitempty"`
+	AbstractToken
 	Customer *CustomerTokenWithContactDetails       `json:"customer,omitempty"`
 	Mandate  *MandateSepaDirectDebitWithoutCreditor `json:"mandate,omitempty"`
 }

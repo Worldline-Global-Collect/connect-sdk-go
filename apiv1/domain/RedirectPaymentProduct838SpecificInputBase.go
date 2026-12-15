@@ -5,8 +5,7 @@ package domain
 
 // RedirectPaymentProduct838SpecificInputBase represents class RedirectPaymentProduct838SpecificInputBase.
 type RedirectPaymentProduct838SpecificInputBase struct {
-	NetworkData         *string `json:"networkData,omitempty"`
-	NetworkSessionToken *string `json:"networkSessionToken,omitempty"`
+	AbstractRedirectPaymentProduct838SpecificInput
 }
 
 // NewRedirectPaymentProduct838SpecificInputBase constructs a new RedirectPaymentProduct838SpecificInputBase instance.

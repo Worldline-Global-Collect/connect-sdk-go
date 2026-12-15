@@ -5,8 +5,8 @@ package domain
 
 // SepaDirectDebitPaymentMethodSpecificInputBase represents class SepaDirectDebitPaymentMethodSpecificInputBase.
 type SepaDirectDebitPaymentMethodSpecificInputBase struct {
+	AbstractSepaDirectDebitPaymentMethodSpecificInput
 	PaymentProduct771SpecificInput *SepaDirectDebitPaymentProduct771SpecificInputBase `json:"paymentProduct771SpecificInput,omitempty"`
-	PaymentProductID               *int32                                             `json:"paymentProductId,omitempty"`
 }
 
 // NewSepaDirectDebitPaymentMethodSpecificInputBase constructs a new SepaDirectDebitPaymentMethodSpecificInputBase instance.

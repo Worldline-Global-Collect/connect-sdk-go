@@ -7,7 +7,6 @@ import (
 	"errors"
 	"fmt"
 	"io"
-	"io/ioutil"
 	"mime/multipart"
 	"net"
 	"net/http"
@@ -234,7 +233,7 @@ func (c *DefaultConnection) logResponse(id string, reader io.Reader, binaryRespo
 			// continue with logging
 		}
 	} else {
-		bodyBuff, err := ioutil.ReadAll(reader)
+		bodyBuff, err := io.ReadAll(reader)
 		if err != nil {
 			c.logError(id, err)
 			// continue with logging
@@ -258,7 +257,9 @@ func (c *DefaultConnection) logError(id string, err error) {
 	}
 }
 
-var quoteEscaper = strings.NewReplacer("\\", "\\\\", `"`, "\\\"")
+// When Go 1.24 and lower no longer need to be supported, quoteEscaper and escapeQuotes can be replaced by multipart.FileContentDisposition
+
+var quoteEscaper = strings.NewReplacer("\\", "\\\\", `"`, "\\\"", "\r", "%0D", "\n", "%0A")
 
 func escapeQuotes(s string) string {
 	return quoteEscaper.Replace(s)

@@ -5,7 +5,7 @@ package domain
 
 // CashPaymentMethodSpecificInputBase represents class CashPaymentMethodSpecificInputBase.
 type CashPaymentMethodSpecificInputBase struct {
-	PaymentProductID *int32 `json:"paymentProductId,omitempty"`
+	AbstractCashPaymentMethodSpecificInput
 }
 
 // NewCashPaymentMethodSpecificInputBase constructs a new CashPaymentMethodSpecificInputBase instance.

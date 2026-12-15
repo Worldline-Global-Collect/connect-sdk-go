@@ -5,10 +5,9 @@ package domain
 
 // ClickToPayConfigurationVisa represents class ClickToPayConfigurationVisa.
 type ClickToPayConfigurationVisa struct {
-	EncryptionKey  *string `json:"encryptionKey,omitempty"`
-	NModulus       *string `json:"nModulus,omitempty"`
-	SrcInitiatorID *string `json:"srcInitiatorId,omitempty"`
-	SrciDpaID      *string `json:"srciDpaId,omitempty"`
+	ClickToPaySchemeConfigurationBase
+	EncryptionKey *string `json:"encryptionKey,omitempty"`
+	NModulus      *string `json:"nModulus,omitempty"`
 }
 
 // NewClickToPayConfigurationVisa constructs a new ClickToPayConfigurationVisa instance.

@@ -5,8 +5,7 @@ package domain
 
 // ApprovePaymentNonSepaDirectDebitPaymentMethodSpecificInput represents class ApprovePaymentNonSepaDirectDebitPaymentMethodSpecificInput.
 type ApprovePaymentNonSepaDirectDebitPaymentMethodSpecificInput struct {
-	DateCollect *string `json:"dateCollect,omitempty"`
-	Token       *string `json:"token,omitempty"`
+	ApprovePaymentDirectDebitPaymentMethodSpecificInput
 }
 
 // NewApprovePaymentNonSepaDirectDebitPaymentMethodSpecificInput constructs a new ApprovePaymentNonSepaDirectDebitPaymentMethodSpecificInput instance.

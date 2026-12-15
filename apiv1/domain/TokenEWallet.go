@@ -5,7 +5,7 @@ package domain
 
 // TokenEWallet represents class TokenEWallet.
 type TokenEWallet struct {
-	Alias    *string           `json:"alias,omitempty"`
+	AbstractToken
 	Customer *CustomerToken    `json:"customer,omitempty"`
 	Data     *TokenEWalletData `json:"data,omitempty"`
 }

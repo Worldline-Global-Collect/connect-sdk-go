@@ -5,9 +5,7 @@ package domain
 
 // PersonalNameRiskAssessment represents class PersonalNameRiskAssessment.
 type PersonalNameRiskAssessment struct {
-	FirstName     *string `json:"firstName,omitempty"`
-	Surname       *string `json:"surname,omitempty"`
-	SurnamePrefix *string `json:"surnamePrefix,omitempty"`
+	PersonalNameBase
 }
 
 // NewPersonalNameRiskAssessment constructs a new PersonalNameRiskAssessment instance.

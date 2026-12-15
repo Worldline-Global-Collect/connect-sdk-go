@@ -5,9 +5,9 @@ package domain
 
 // PaymentOutput represents class PaymentOutput.
 type PaymentOutput struct {
+	OrderOutput
 	AmountCaptureRequested                     *int64                                         `json:"amountCaptureRequested,omitempty"`
 	AmountCaptured                             *int64                                         `json:"amountCaptured,omitempty"`
-	AmountOfMoney                              *AmountOfMoney                                 `json:"amountOfMoney,omitempty"`
 	AmountPaid                                 *int64                                         `json:"amountPaid,omitempty"`
 	AmountRefundRequested                      *int64                                         `json:"amountRefundRequested,omitempty"`
 	AmountRefunded                             *int64                                         `json:"amountRefunded,omitempty"`
@@ -22,7 +22,6 @@ type PaymentOutput struct {
 	Operations                                 *[]PaymentOperation                            `json:"operations,omitempty"`
 	PaymentMethod                              *string                                        `json:"paymentMethod,omitempty"`
 	RedirectPaymentMethodSpecificOutput        *RedirectPaymentMethodSpecificOutput           `json:"redirectPaymentMethodSpecificOutput,omitempty"`
-	References                                 *PaymentReferences                             `json:"references,omitempty"`
 	ReversalReason                             *string                                        `json:"reversalReason,omitempty"`
 	SepaDirectDebitPaymentMethodSpecificOutput *SepaDirectDebitPaymentMethodSpecificOutput    `json:"sepaDirectDebitPaymentMethodSpecificOutput,omitempty"`
 }

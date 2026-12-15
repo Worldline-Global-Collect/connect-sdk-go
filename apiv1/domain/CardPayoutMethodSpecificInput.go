@@ -5,6 +5,7 @@ package domain
 
 // CardPayoutMethodSpecificInput represents class CardPayoutMethodSpecificInput.
 type CardPayoutMethodSpecificInput struct {
+	AbstractPayoutMethodSpecificInput
 	Card             *Card            `json:"card,omitempty"`
 	PaymentProductID *int32           `json:"paymentProductId,omitempty"`
 	Recipient        *PayoutRecipient `json:"recipient,omitempty"`

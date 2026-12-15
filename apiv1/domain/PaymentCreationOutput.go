@@ -5,8 +5,7 @@ package domain
 
 // PaymentCreationOutput represents class PaymentCreationOutput.
 type PaymentCreationOutput struct {
-	AdditionalReference   *string `json:"additionalReference,omitempty"`
-	ExternalReference     *string `json:"externalReference,omitempty"`
+	PaymentCreationReferences
 	IsCheckedRememberMe   *bool   `json:"isCheckedRememberMe,omitempty"`
 	IsNewToken            *bool   `json:"isNewToken,omitempty"`
 	Token                 *string `json:"token,omitempty"`

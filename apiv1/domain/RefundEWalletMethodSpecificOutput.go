@@ -5,10 +5,8 @@ package domain
 
 // RefundEWalletMethodSpecificOutput represents class RefundEWalletMethodSpecificOutput.
 type RefundEWalletMethodSpecificOutput struct {
+	RefundMethodSpecificOutput
 	PaymentProduct840SpecificOutput *RefundPaymentProduct840SpecificOutput `json:"paymentProduct840SpecificOutput,omitempty"`
-	RefundProductID                 *int32                                 `json:"refundProductId,omitempty"`
-	TotalAmountPaid                 *int64                                 `json:"totalAmountPaid,omitempty"`
-	TotalAmountRefunded             *int64                                 `json:"totalAmountRefunded,omitempty"`
 }
 
 // NewRefundEWalletMethodSpecificOutput constructs a new RefundEWalletMethodSpecificOutput instance.

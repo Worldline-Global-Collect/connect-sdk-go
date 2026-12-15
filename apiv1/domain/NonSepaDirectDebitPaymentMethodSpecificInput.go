@@ -5,12 +5,12 @@ package domain
 
 // NonSepaDirectDebitPaymentMethodSpecificInput represents class NonSepaDirectDebitPaymentMethodSpecificInput.
 type NonSepaDirectDebitPaymentMethodSpecificInput struct {
+	AbstractPaymentMethodSpecificInput
 	DateCollect                       *string                                           `json:"dateCollect,omitempty"`
 	DirectDebitText                   *string                                           `json:"directDebitText,omitempty"`
 	IsRecurring                       *bool                                             `json:"isRecurring,omitempty"`
 	PaymentProduct705SpecificInput    *NonSepaDirectDebitPaymentProduct705SpecificInput `json:"paymentProduct705SpecificInput,omitempty"`
 	PaymentProduct730SpecificInput    *NonSepaDirectDebitPaymentProduct730SpecificInput `json:"paymentProduct730SpecificInput,omitempty"`
-	PaymentProductID                  *int32                                            `json:"paymentProductId,omitempty"`
 	RecurringPaymentSequenceIndicator *string                                           `json:"recurringPaymentSequenceIndicator,omitempty"`
 	RequiresApproval                  *bool                                             `json:"requiresApproval,omitempty"`
 	Token                             *string                                           `json:"token,omitempty"`

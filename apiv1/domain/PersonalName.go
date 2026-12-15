@@ -5,10 +5,8 @@ package domain
 
 // PersonalName represents class PersonalName.
 type PersonalName struct {
-	FirstName     *string `json:"firstName,omitempty"`
-	Surname       *string `json:"surname,omitempty"`
-	SurnamePrefix *string `json:"surnamePrefix,omitempty"`
-	Title         *string `json:"title,omitempty"`
+	PersonalNameBase
+	Title *string `json:"title,omitempty"`
 }
 
 // NewPersonalName constructs a new PersonalName instance.

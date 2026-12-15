@@ -5,7 +5,7 @@ package domain
 
 // RedirectPaymentProduct840SpecificInputBase represents class RedirectPaymentProduct840SpecificInputBase.
 type RedirectPaymentProduct840SpecificInputBase struct {
-	AddressSelectionAtPayPal *bool `json:"addressSelectionAtPayPal,omitempty"`
+	AbstractRedirectPaymentProduct840SpecificInput
 }
 
 // NewRedirectPaymentProduct840SpecificInputBase constructs a new RedirectPaymentProduct840SpecificInputBase instance.

@@ -5,7 +5,7 @@ package domain
 
 // RecurringBillingDetails represents class RecurringBillingDetails.
 type RecurringBillingDetails struct {
-	Description *string `json:"description,omitempty"`
+	BaseBillingDetails
 }
 
 // NewRecurringBillingDetails constructs a new RecurringBillingDetails instance.

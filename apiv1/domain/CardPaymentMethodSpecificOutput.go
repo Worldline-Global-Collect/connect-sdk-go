@@ -5,6 +5,7 @@ package domain
 
 // CardPaymentMethodSpecificOutput represents class CardPaymentMethodSpecificOutput.
 type CardPaymentMethodSpecificOutput struct {
+	AbstractPaymentMethodSpecificOutput
 	AuthorisationCode          *string              `json:"authorisationCode,omitempty"`
 	Card                       *CardEssentials      `json:"card,omitempty"`
 	ClickToPayUsed             *bool                `json:"clickToPayUsed,omitempty"`
@@ -14,7 +15,6 @@ type CardPaymentMethodSpecificOutput struct {
 	NetworkTokenUsed           *bool                `json:"networkTokenUsed,omitempty"`
 	OriginalTransactionLinkID  *string              `json:"originalTransactionLinkId,omitempty"`
 	PaymentAccountReference    *string              `json:"paymentAccountReference,omitempty"`
-	PaymentProductID           *int32               `json:"paymentProductId,omitempty"`
 	SchemeTransactionID        *string              `json:"schemeTransactionId,omitempty"`
 	ThreeDSecureResults        *ThreeDSecureResults `json:"threeDSecureResults,omitempty"`
 	Token                      *string              `json:"token,omitempty"`

@@ -5,12 +5,9 @@ package domain
 
 // CustomerToken represents class CustomerToken.
 type CustomerToken struct {
+	CustomerBase
 	BillingAddress      *Address                  `json:"billingAddress,omitempty"`
-	CompanyInformation  *CompanyInformation       `json:"companyInformation,omitempty"`
-	MerchantCustomerID  *string                   `json:"merchantCustomerId,omitempty"`
 	PersonalInformation *PersonalInformationToken `json:"personalInformation,omitempty"`
-	// Deprecated: Use companyInformation.vatNumber instead
-	VatNumber           *string                   `json:"vatNumber,omitempty"`
 }
 
 // NewCustomerToken constructs a new CustomerToken instance.
